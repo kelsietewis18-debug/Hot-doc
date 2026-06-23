@@ -1,0 +1,6 @@
+{
+  "name": "Live IPTV Player +18",
+  "description": "Premium adult live stream and IPTV directory with interactive age verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

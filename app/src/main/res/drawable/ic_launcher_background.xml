@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Sophisticated deep gradient matching luxury dark styling guidelines -->
+    <path
+        android:fillColor="#0D0B10"
+        android:pathData="M0,0h108v108h-108z" />
+    <path
+        android:fillColor="#17121F"
+        android:pathData="M0,0 L108,10c0,0 -40,30 -60,60 c-10,15 -48,38 -48,38 Z" />
+</vector>
